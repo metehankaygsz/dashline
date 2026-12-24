@@ -130,7 +130,7 @@
                             android:layout_width="38dp"
                             android:layout_height="38dp"
                             android:padding="8dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?attr/selectableItemBackgroundBorderless"
                             android:contentDescription="@string/chrono_start_stop"
                             app:srcCompat="@drawable/ic_play" />
 
@@ -139,7 +139,7 @@
                             android:layout_width="38dp"
                             android:layout_height="38dp"
                             android:padding="8dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?attr/selectableItemBackgroundBorderless"
                             android:contentDescription="@string/chrono_reset"
                             app:srcCompat="@drawable/ic_reset" />
                     </LinearLayout>
@@ -414,7 +414,7 @@
                             android:layout_width="44dp"
                             android:layout_height="44dp"
                             android:padding="9dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?attr/selectableItemBackgroundBorderless"
                             android:contentDescription="@string/media_previous"
                             app:srcCompat="@drawable/ic_skip_previous" />
 
@@ -435,7 +435,7 @@
                             android:layout_width="44dp"
                             android:layout_height="44dp"
                             android:padding="9dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?attr/selectableItemBackgroundBorderless"
                             android:contentDescription="@string/media_next"
                             app:srcCompat="@drawable/ic_skip_next" />
                     </LinearLayout>
@@ -453,7 +453,7 @@
                             android:layout_width="34dp"
                             android:layout_height="34dp"
                             android:padding="6dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?attr/selectableItemBackgroundBorderless"
                             android:contentDescription="@string/volume_mute"
                             app:srcCompat="@drawable/ic_volume" />
 

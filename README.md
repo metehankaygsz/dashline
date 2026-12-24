@@ -341,6 +341,9 @@ things:
   render as app icons before Android 5.0. Adaptive icons in `mipmap-anydpi-v26`
   are used only on API 26+.
 - **API 21+ theme attributes** live in `values-v21/` so they don't affect KitKat.
+  In layouts, take them from AppCompat (`?attr/…`), never from the framework
+  (`?android:attr/…`): KitKat can't resolve a framework attribute it doesn't
+  know, and the screen crashes as it opens.
 - **Fullscreen** goes through `WindowInsetsControllerCompat` rather than the
   raw `systemUiVisibility` flags: from targetSdk 35 Android enforces
   edge-to-edge and those flags stop behaving predictably. The compat layer

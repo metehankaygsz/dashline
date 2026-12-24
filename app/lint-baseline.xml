@@ -134,182 +134,6 @@
     </issue>
 
     <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/activity_home.xml"
-            line="127"
-            column="25"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout-port/activity_home.xml"
-            line="133"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/activity_home.xml"
-            line="136"
-            column="25"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout-port/activity_home.xml"
-            line="142"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout-port/activity_home.xml"
-            line="417"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout-port/activity_home.xml"
-            line="438"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/activity_home.xml"
-            line="443"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout-port/activity_home.xml"
-            line="456"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/activity_home.xml"
-            line="464"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="                            android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/activity_home.xml"
-            line="483"
-            column="29"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/item_tab_edit.xml"
-            line="40"
-            column="9"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/item_tab_edit.xml"
-            line="49"
-            column="9"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/item_tab_edit.xml"
-            line="58"
-            column="9"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/view_page_header.xml"
-            line="22"
-            column="9"/>
-    </issue>
-
-    <issue
-        id="NewApi"
-        message="`?android:attr/selectableItemBackgroundBorderless` requires API level 21 (current min is 19)"
-        errorLine1="        android:background=&quot;?android:attr/selectableItemBackgroundBorderless&quot;"
-        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/layout/view_page_header.xml"
-            line="45"
-            column="9"/>
-    </issue>
-
-    <issue
-        id="OverrideAbstract"
-        message="Must override `android.service.notification.NotificationListenerService.onNotificationPosted(android.service.notification.StatusBarNotification)`: Method was abstract until 21, and your `minSdkVersion` is 19"
-        errorLine1="class MediaNotificationListener : NotificationListenerService()"
-        errorLine2="      ~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/dashline/launcher/MediaNotificationListener.kt"
-            line="13"
-            column="7"/>
-    </issue>
-
-    <issue
         id="UnusedAttribute"
         message="Attribute `android:foreground` has no effect on API levels lower than 23 (current min is 19)"
         errorLine1="                android:foreground=&quot;?android:attr/selectableItemBackground&quot;>"
@@ -355,7 +179,7 @@
 
     <issue
         id="AndroidGradlePluginVersion"
-        message="A newer version of Gradle than 8.13 is available: 8.14.6"
+        message="A newer version of Gradle than 8.13 is available: 8.14.9"
         errorLine1="distributionUrl=https\://services.gradle.org/distributions/gradle-8.13-bin.zip"
         errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
@@ -396,7 +220,7 @@
 
     <issue
         id="GradleDependency"
-        message="A newer version of androidx.core:core-ktx than 1.9.0 is available: 1.19.1"
+        message="A newer version of androidx.core:core-ktx than 1.9.0 is available: 1.20.0"
         errorLine1="    implementation(&quot;androidx.core:core-ktx:1.9.0&quot;)"
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
