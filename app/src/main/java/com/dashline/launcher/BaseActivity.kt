@@ -59,10 +59,23 @@ abstract class BaseActivity : AppCompatActivity() {
      *
      * Uses the AndroidX compat controller rather than the raw systemUiVisibility
      * flags: from targetSdk 35 Android enforces edge-to-edge and the legacy flags
-     * stop behaving predictably. The compat layer maps to those same flags on old
-     * devices, so KitKat still works.
+     * stop behaving predictably.
+     *
+     * KitKat needs the flags all the same. The compat controller does nothing at
+     * all below Android 5.0, yet setDecorFitsSystemWindows still works there — so
+     * the bars stayed up and the dashboard was drawn underneath them. The
+     * LAYOUT_* flags are left out on purpose: without them Android keeps the
+     * content clear of any bar that is still showing, and some head units have
+     * climate and navigation bars that may not hide.
      */
     private fun enterImmersive() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.LOLLIPOP) {
+            @Suppress("DEPRECATION")
+            window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_FULLSCREEN or
+                View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or
+                View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
+            return
+        }
         WindowCompat.setDecorFitsSystemWindows(window, false)
         WindowCompat.getInsetsController(window, window.decorView).apply {
             hide(WindowInsetsCompat.Type.systemBars())

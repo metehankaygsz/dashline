@@ -347,7 +347,7 @@ things:
 - **Fullscreen** goes through `WindowInsetsControllerCompat` rather than the
   raw `systemUiVisibility` flags: from targetSdk 35 Android enforces
   edge-to-edge and those flags stop behaving predictably. The compat layer
-  maps to them on old devices, so KitKat still works.
+  does nothing below Android 5.0, so KitKat sets the flags directly.
 - **The language override** wraps each activity's context instead of using
   `AppCompatDelegate.setApplicationLocales`, which needs appcompat 1.6+.
 - **The media panel requires Android 5.0+** (`MediaSessionManager`). On KitKat it
