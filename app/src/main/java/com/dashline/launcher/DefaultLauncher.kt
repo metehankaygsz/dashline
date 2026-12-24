@@ -22,8 +22,11 @@ object DefaultLauncher {
     /**
      * Ask the system to make us the default launcher. On Android 10+ this shows the
      * clean role dialog; on older versions it opens the Home-app settings screen.
+     *
+     * Returns false when there was nothing to open: Android 4.4 has no such
+     * screen, and there the choice is offered on the next press of Home instead.
      */
-    fun request(activity: Activity, requestCode: Int) {
+    fun request(activity: Activity, requestCode: Int): Boolean {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             val rm = activity.getSystemService(RoleManager::class.java)
             if (rm != null && rm.isRoleAvailable(RoleManager.ROLE_HOME) &&
@@ -32,19 +35,18 @@ object DefaultLauncher {
                 activity.startActivityForResult(
                     rm.createRequestRoleIntent(RoleManager.ROLE_HOME), requestCode
                 )
-                return
+                return true
             }
         }
-        openHomeSettings(activity)
+        return openHomeSettings(activity)
     }
 
-    private fun openHomeSettings(context: Context) {
-        try {
-            context.startActivity(
-                Intent(Settings.ACTION_HOME_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            )
-        } catch (e: Exception) {
-            // Very old / stripped units may lack this screen; nothing else we can do.
-        }
+    private fun openHomeSettings(context: Context): Boolean = try {
+        context.startActivity(
+            Intent(Settings.ACTION_HOME_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        )
+        true
+    } catch (e: Exception) {
+        false  // Very old / stripped units may lack this screen.
     }
 }

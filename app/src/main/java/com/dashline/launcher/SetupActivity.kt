@@ -41,9 +41,11 @@ class SetupActivity : BaseActivity() {
         binding.doneButton.setOnClickListener {
             prefs.setupDone = true
             // Offer to become the default launcher as the last onboarding step.
-            if (!DefaultLauncher.isDefault(this)) {
-                DefaultLauncher.request(this, REQ_DEFAULT)
-            } else {
+            // Where there is no screen for that, go straight to the dashboard:
+            // otherwise the button looks dead and there is no way off this page.
+            if (DefaultLauncher.isDefault(this) ||
+                !DefaultLauncher.request(this, REQ_DEFAULT)
+            ) {
                 goHome()
             }
         }
